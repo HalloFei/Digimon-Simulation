@@ -1,0 +1,21 @@
+# virtual environment (7+ GB, recreate from requirements.txt)
+venv/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.idea/
+*.iml
+
+# simulation output
+simulation_logs/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

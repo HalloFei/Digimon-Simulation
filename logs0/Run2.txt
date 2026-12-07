@@ -1,0 +1,524 @@
+{
+    "simulation_config": {
+        "WORLD": {
+            "initial_population": 40000,
+            "total_data_size": 20000000000.0,
+            "number_of_islands": 64,
+            "simulation_length_months": 150
+        },
+        "DIGIMON": {
+            "initial_data_size": 0.8,
+            "hatch_timer_months": 2,
+            "initial_data_size_variability": 0.2,
+            "age_limit_variability": 0.2,
+            "natural_growth_block": 0.8,
+            "hunger_rate": 0.1,
+            "starvation_threshold": 0.6,
+            "metabolic_rate": 0.05,
+            "natural_growth_factors_by_stage": {
+                "Rookie": 0.1106,
+                "Champion": 0.0494,
+                "Ultimate": 0.013,
+                "Mega": 5e-05
+            }
+        },
+        "BATTLE": {
+            "hunger_to_battle_threshold": 0.4,
+            "stage_advantage_multiplier": 10.0,
+            "data_reward_factor": 0.5,
+            "predator_prey_chance": 0.8,
+            "history_length": 5,
+            "brutality_loss_count": 4
+        },
+        "EVOLUTION": {
+            "threshold_variability_min": 0.8,
+            "threshold_variability_max": 1.2,
+            "nominal_age_limits": {
+                "Baby": 4,
+                "Rookie": 50,
+                "Champion": 150,
+                "Ultimate": 200,
+                "Mega": 200
+            },
+            "stages": {
+                "Baby": {
+                    "evolves_to": "Rookie",
+                    "age_threshold": 3,
+                    "rank": 1
+                },
+                "Rookie": {
+                    "evolves_to": "Champion",
+                    "evolution_threshold": 50.0,
+                    "rank": 2
+                },
+                "Champion": {
+                    "evolves_to": "Ultimate",
+                    "evolution_threshold": 3700.0,
+                    "rank": 3
+                },
+                "Ultimate": {
+                    "evolves_to": "Mega",
+                    "evolution_threshold": 370000.0,
+                    "rank": 4
+                },
+                "Mega": {
+                    "evolves_to": null,
+                    "evolution_threshold": 2000000000.0,
+                    "rank": 5
+                }
+            }
+        }
+    },
+    "run_data": [
+        {
+            "month": 5,
+            "world_status": {
+                "population_count": 114744,
+                "egg_count": 49536,
+                "used_data_size_gb": 109105.31548280087
+            },
+            "population_distribution": {
+                "Baby": 74744,
+                "Rookie": 40000,
+                "Champion": 0,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 10,
+            "world_status": {
+                "population_count": 236923,
+                "egg_count": 49866,
+                "used_data_size_gb": 354477.2435219738
+            },
+            "population_distribution": {
+                "Baby": 74845,
+                "Rookie": 162078,
+                "Champion": 0,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 15,
+            "world_status": {
+                "population_count": 344412,
+                "egg_count": 50316,
+                "used_data_size_gb": 880165.9700435853
+            },
+            "population_distribution": {
+                "Baby": 74584,
+                "Rookie": 269828,
+                "Champion": 0,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 20,
+            "world_status": {
+                "population_count": 437548,
+                "egg_count": 49740,
+                "used_data_size_gb": 1953178.2188333885
+            },
+            "population_distribution": {
+                "Baby": 75318,
+                "Rookie": 362230,
+                "Champion": 0,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 25,
+            "world_status": {
+                "population_count": 515095,
+                "egg_count": 50038,
+                "used_data_size_gb": 4091974.789235929
+            },
+            "population_distribution": {
+                "Baby": 74754,
+                "Rookie": 440337,
+                "Champion": 4,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 30,
+            "world_status": {
+                "population_count": 579577,
+                "egg_count": 49745,
+                "used_data_size_gb": 8215917.909975935
+            },
+            "population_distribution": {
+                "Baby": 74632,
+                "Rookie": 493067,
+                "Champion": 11878,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 35,
+            "world_status": {
+                "population_count": 632185,
+                "egg_count": 50377,
+                "used_data_size_gb": 14680417.940527301
+            },
+            "population_distribution": {
+                "Baby": 74856,
+                "Rookie": 443890,
+                "Champion": 113439,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 40,
+            "world_status": {
+                "population_count": 673116,
+                "egg_count": 50289,
+                "used_data_size_gb": 22766728.659168657
+            },
+            "population_distribution": {
+                "Baby": 75412,
+                "Rookie": 376356,
+                "Champion": 221348,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 45,
+            "world_status": {
+                "population_count": 700313,
+                "egg_count": 50050,
+                "used_data_size_gb": 32668416.037959863
+            },
+            "population_distribution": {
+                "Baby": 75308,
+                "Rookie": 335739,
+                "Champion": 289266,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 50,
+            "world_status": {
+                "population_count": 716836,
+                "egg_count": 49990,
+                "used_data_size_gb": 45194943.1140107
+            },
+            "population_distribution": {
+                "Baby": 75059,
+                "Rookie": 307225,
+                "Champion": 334552,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 55,
+            "world_status": {
+                "population_count": 725280,
+                "egg_count": 50067,
+                "used_data_size_gb": 61295195.82922406
+            },
+            "population_distribution": {
+                "Baby": 75246,
+                "Rookie": 282586,
+                "Champion": 367448,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 60,
+            "world_status": {
+                "population_count": 729715,
+                "egg_count": 50627,
+                "used_data_size_gb": 82142597.92080551
+            },
+            "population_distribution": {
+                "Baby": 75374,
+                "Rookie": 261924,
+                "Champion": 392417,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 65,
+            "world_status": {
+                "population_count": 731749,
+                "egg_count": 50390,
+                "used_data_size_gb": 109249434.65869276
+            },
+            "population_distribution": {
+                "Baby": 75837,
+                "Rookie": 245253,
+                "Champion": 410659,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 70,
+            "world_status": {
+                "population_count": 730974,
+                "egg_count": 49931,
+                "used_data_size_gb": 144650748.60924348
+            },
+            "population_distribution": {
+                "Baby": 75190,
+                "Rookie": 231866,
+                "Champion": 423918,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 75,
+            "world_status": {
+                "population_count": 727839,
+                "egg_count": 49842,
+                "used_data_size_gb": 191014496.99640384
+            },
+            "population_distribution": {
+                "Baby": 74919,
+                "Rookie": 219499,
+                "Champion": 433421,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 80,
+            "world_status": {
+                "population_count": 723799,
+                "egg_count": 49801,
+                "used_data_size_gb": 251798175.0077574
+            },
+            "population_distribution": {
+                "Baby": 74488,
+                "Rookie": 208961,
+                "Champion": 440350,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 85,
+            "world_status": {
+                "population_count": 719682,
+                "egg_count": 49115,
+                "used_data_size_gb": 331799526.3661215
+            },
+            "population_distribution": {
+                "Baby": 73998,
+                "Rookie": 200302,
+                "Champion": 445381,
+                "Ultimate": 1,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 90,
+            "world_status": {
+                "population_count": 714839,
+                "egg_count": 49205,
+                "used_data_size_gb": 437036950.02243143
+            },
+            "population_distribution": {
+                "Baby": 73739,
+                "Rookie": 191940,
+                "Champion": 449069,
+                "Ultimate": 91,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 95,
+            "world_status": {
+                "population_count": 710942,
+                "egg_count": 48893,
+                "used_data_size_gb": 575094745.0877749
+            },
+            "population_distribution": {
+                "Baby": 73805,
+                "Rookie": 185185,
+                "Champion": 450268,
+                "Ultimate": 1684,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 100,
+            "world_status": {
+                "population_count": 708057,
+                "egg_count": 48103,
+                "used_data_size_gb": 754823388.5803972
+            },
+            "population_distribution": {
+                "Baby": 73313,
+                "Rookie": 180777,
+                "Champion": 441088,
+                "Ultimate": 12879,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 105,
+            "world_status": {
+                "population_count": 707669,
+                "egg_count": 48015,
+                "used_data_size_gb": 987377418.7760701
+            },
+            "population_distribution": {
+                "Baby": 72086,
+                "Rookie": 180224,
+                "Champion": 405568,
+                "Ultimate": 49791,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 110,
+            "world_status": {
+                "population_count": 717569,
+                "egg_count": 48388,
+                "used_data_size_gb": 1291480613.9095805
+            },
+            "population_distribution": {
+                "Baby": 72026,
+                "Rookie": 190504,
+                "Champion": 336951,
+                "Ultimate": 118088,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 115,
+            "world_status": {
+                "population_count": 740606,
+                "egg_count": 52916,
+                "used_data_size_gb": 1679385722.5474358
+            },
+            "population_distribution": {
+                "Baby": 74421,
+                "Rookie": 220856,
+                "Champion": 243733,
+                "Ultimate": 201596,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 120,
+            "world_status": {
+                "population_count": 774181,
+                "egg_count": 68576,
+                "used_data_size_gb": 2122577815.0794773
+            },
+            "population_distribution": {
+                "Baby": 89141,
+                "Rookie": 281722,
+                "Champion": 129151,
+                "Ultimate": 274167,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 125,
+            "world_status": {
+                "population_count": 834416,
+                "egg_count": 73232,
+                "used_data_size_gb": 2689393448.3477874
+            },
+            "population_distribution": {
+                "Baby": 114836,
+                "Rookie": 388163,
+                "Champion": 25275,
+                "Ultimate": 306142,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 130,
+            "world_status": {
+                "population_count": 906116,
+                "egg_count": 56697,
+                "used_data_size_gb": 3765091811.7830024
+            },
+            "population_distribution": {
+                "Baby": 92561,
+                "Rookie": 512487,
+                "Champion": 15289,
+                "Ultimate": 285779,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 135,
+            "world_status": {
+                "population_count": 933085,
+                "egg_count": 56478,
+                "used_data_size_gb": 5126063509.076647
+            },
+            "population_distribution": {
+                "Baby": 86783,
+                "Rookie": 557240,
+                "Champion": 35803,
+                "Ultimate": 253259,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 140,
+            "world_status": {
+                "population_count": 944785,
+                "egg_count": 54446,
+                "used_data_size_gb": 6549496316.130663
+            },
+            "population_distribution": {
+                "Baby": 82508,
+                "Rookie": 556237,
+                "Champion": 69677,
+                "Ultimate": 236363,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 145,
+            "world_status": {
+                "population_count": 944793,
+                "egg_count": 55773,
+                "used_data_size_gb": 7494016505.118043
+            },
+            "population_distribution": {
+                "Baby": 84139,
+                "Rookie": 519472,
+                "Champion": 107484,
+                "Ultimate": 233698,
+                "Mega": 0
+            }
+        },
+        {
+            "month": 150,
+            "world_status": {
+                "population_count": 944463,
+                "egg_count": 51565,
+                "used_data_size_gb": 8382243405.796972
+            },
+            "population_distribution": {
+                "Baby": 79984,
+                "Rookie": 472042,
+                "Champion": 158862,
+                "Ultimate": 233575,
+                "Mega": 0
+            }
+        }
+    ]
+}

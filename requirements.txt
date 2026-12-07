@@ -1,0 +1,17 @@
+# digimon — runtime dependencies
+#
+# Verified against the source: the simulation imports only numpy and torch
+# (everything else is the Python standard library). The packages that were in
+# the author's venv but are unused here (matplotlib, torchvision, pillow) have
+# been dropped so installs stay small.
+#
+# Python 3.10+ is required.
+#
+# GPU (CUDA 12.8) — matches the author's tested environment:
+--extra-index-url https://download.pytorch.org/whl/cu128
+numpy==2.2.6
+torch==2.8.0+cu128
+#
+# CPU-only machine? Drop the two lines above and install the plain PyPI wheels:
+#   pip install "numpy>=2.0" "torch>=2.4"
+# then set GPU_SETTINGS['DEVICE'] = 'cpu' in config.py.

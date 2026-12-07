@@ -1,0 +1,88 @@
+# version 0.1
+# high battle reward of 0.8
+# constant natural growth rate of 0.1 across all stages
+# slow metabolic_rate = 0.02
+# low birth rate of 0.000001
+
+{
+    "simulation_config": {
+        "WORLD": {
+            "initial_population": 20000,
+            "total_data_size": 2000000000.0,
+            "number_of_islands": 30,
+            "simulation_length_months": 50
+        },
+        "DIGIMON": {
+            "initial_data_size": 0.8,
+            "hatch_timer_months": 3,
+            "initial_data_size_variability": 0.2,
+            "age_limit_variability": 0.2,
+            "natural_growth_factor": 0.1,
+            "natural_growth_block": 0.8,
+            "hunger_rate": 0.1,
+            "starvation_threshold": 0.6,
+            "metabolic_rate": 0.02
+        },
+        "BATTLE": {
+            "hunger_to_battle_threshold": 0.4,
+            "stage_advantage_multiplier": 10.0,
+            "data_reward_factor": 0.8,
+            "predator_prey_chance": 0.8,
+            "history_length": 7,
+            "brutality_loss_count": 5
+        },
+        "EVOLUTION": {
+            "threshold_variability_min": 0.8,
+            "threshold_variability_max": 1.2,
+            "nominal_age_limits": {
+                "Baby": 4,
+                "Rookie": 50,
+                "Champion": 200,
+                "Ultimate": 1000,
+                "Mega": 5000
+            },
+            "stages": {
+                "Baby": {
+                    "evolves_to": "Rookie",
+                    "age_threshold": 3,
+                    "rank": 1
+                },
+                "Rookie": {
+                    "evolves_to": "Champion",
+                    "evolution_threshold": 50.0,
+                    "rank": 2
+                },
+                "Champion": {
+                    "evolves_to": "Ultimate",
+                    "evolution_threshold": 3700.0,
+                    "rank": 3
+                },
+                "Ultimate": {
+                    "evolves_to": "Mega",
+                    "evolution_threshold": 370000.0,
+                    "rank": 4
+                },
+                "Mega": {
+                    "evolves_to": null,
+                    "evolution_threshold": Infinity,
+                    "rank": 5
+                }
+            }
+        }
+    },
+    "run_data": [
+        {
+            "month": 50,
+            "population_count": 808826,
+            "egg_count": 71286,
+            "used_data_size": 104655384.95617838,
+            "stage_distribution": {
+                "Baby": 72377,
+                "Rookie": 419341,
+                "Champion": 317108,
+                "Ultimate": 0,
+                "Mega": 0
+            }
+        }
+    ]
+}
